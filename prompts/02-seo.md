@@ -1,0 +1,1 @@
+meta tags dinâmicas por rota via i18n, script scripts/prerender.mjs pós-vite build gerando dist/<rota>/index.html com head específico (title/description/OG/Twitter/canonical/hreflang), atualizar deploy.yml para rodar o prerender, robots.txt/sitemap.xml/favicon/JSON-LD, lista de rotas extensível para integração futura com /blog.
