@@ -95,5 +95,24 @@
     "copy": "Living, ever-changing art shaped by tropical roots, Canadian landscapes, and pure intuition.",
     "visit": "Visit",
     "connect": "Connect"
+  },
+  "seo": {
+    "siteName": "OYA Studio",
+    "home": {
+      "title": "OYA Studio — Living and Adaptable Art",
+      "description": "Handcrafted macramé jewellery born from Brazilian roots and Canadian landscapes. Transformable, moldable, and original wearable art."
+    },
+    "manifesto": {
+      "title": "Manifesto — OYA Studio",
+      "description": "The story of Wild instinct, Wander faith, and Weaver ritual. A Brazilian artist weaving roots into art in the heart of Canada."
+    },
+    "collection": {
+      "title": "Collection — OYA Studio",
+      "description": "Explore sculptural macramé earrings — flexible, remoldable, and handcrafted for those who co-create their own style."
+    },
+    "contact": {
+      "title": "Contact — OYA Studio",
+      "description": "Connect with OYA Studio for commissions, collaborations, stockists, or early access to the first macramé earring collection."
+    }
   }
 }

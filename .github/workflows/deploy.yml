@@ -27,6 +27,9 @@ jobs:
       - name: Build
         run: npm run build
 
+      - name: Prerender SEO
+        run: npm run prerender
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml"
+>
+  <url>
+    <loc>https://gabrielnaveseng.github.io/artstudioya/</loc>
+    <lastmod>2026-07-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://gabrielnaveseng.github.io/artstudioya/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://gabrielnaveseng.github.io/artstudioya/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://gabrielnaveseng.github.io/artstudioya/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gabrielnaveseng.github.io/artstudioya/"/>
+  </url>
+  <url>
+    <loc>https://gabrielnaveseng.github.io/artstudioya/manifesto/</loc>
+    <lastmod>2026-07-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://gabrielnaveseng.github.io/artstudioya/manifesto/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://gabrielnaveseng.github.io/artstudioya/manifesto/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://gabrielnaveseng.github.io/artstudioya/manifesto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gabrielnaveseng.github.io/artstudioya/manifesto/"/>
+  </url>
+  <url>
+    <loc>https://gabrielnaveseng.github.io/artstudioya/collection/</loc>
+    <lastmod>2026-07-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://gabrielnaveseng.github.io/artstudioya/collection/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://gabrielnaveseng.github.io/artstudioya/collection/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://gabrielnaveseng.github.io/artstudioya/collection/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gabrielnaveseng.github.io/artstudioya/collection/"/>
+  </url>
+  <url>
+    <loc>https://gabrielnaveseng.github.io/artstudioya/contact/</loc>
+    <lastmod>2026-07-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://gabrielnaveseng.github.io/artstudioya/contact/"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://gabrielnaveseng.github.io/artstudioya/contact/"/>
+    <xhtml:link rel="alternate" hreflang="pt"        href="https://gabrielnaveseng.github.io/artstudioya/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gabrielnaveseng.github.io/artstudioya/contact/"/>
+  </url>
+</urlset>

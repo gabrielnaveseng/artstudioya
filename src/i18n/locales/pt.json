@@ -95,5 +95,24 @@
     "copy": "Arte viva e mutável moldada por raízes tropicais, paisagens canadenses e pura intuição.",
     "visit": "Visite",
     "connect": "Conecte"
+  },
+  "seo": {
+    "siteName": "OYA Studio",
+    "home": {
+      "title": "OYA Studio — Arte Viva e Adaptável",
+      "description": "Joias artesanais em macramê nascidas de raízes brasileiras e paisagens canadenses. Criações portáveis transformáveis, moldáveis e originais."
+    },
+    "manifesto": {
+      "title": "Manifesto — OYA Studio",
+      "description": "A história do instinto Wild, da fé Wander e do ritual Weaver. Uma artista brasileira tecendo raízes em arte no coração do Canadá."
+    },
+    "collection": {
+      "title": "Coleção — OYA Studio",
+      "description": "Explore brincos escultóricos em macramê — flexíveis, remodelados e feitos à mão para quem co-cria o próprio estilo."
+    },
+    "contact": {
+      "title": "Contato — OYA Studio",
+      "description": "Entre em contato com o OYA Studio para encomendas, colaborações, lojistas ou acesso antecipado à primeira coleção de brincos em macramê."
+    }
   }
 }
