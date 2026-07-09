@@ -12,7 +12,7 @@ export const languages = [
 
 export type LanguageCode = (typeof languages)[number]['code']
 
-const storedLanguage = window.localStorage.getItem('studio-morphart-language')
+const storedLanguage = window.localStorage.getItem('studio-oya-language')
 const fallbackLanguage: LanguageCode = 'en'
 const initialLanguage = languages.some((language) => language.code === storedLanguage)
   ? (storedLanguage as LanguageCode)
@@ -32,7 +32,7 @@ void i18n.use(initReactI18next).init({
 })
 
 i18n.on('languageChanged', (language) => {
-  window.localStorage.setItem('studio-morphart-language', language)
+  window.localStorage.setItem('studio-oya-language', language)
   document.documentElement.lang = language
 })
 
