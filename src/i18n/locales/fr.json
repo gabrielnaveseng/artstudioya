@@ -105,5 +105,24 @@
     "copy": "Art vivant et mouvant, façonné par des racines tropicales, des paysages canadiens et une pure intuition.",
     "visit": "Visiter",
     "connect": "Connecter"
+  },
+  "seo": {
+    "siteName": "OYA Studio",
+    "home": {
+      "title": "OYA Studio — Art Vivant et Adaptable",
+      "description": "Bijoux en macramé faits main, nés de racines brésiliennes et de paysages canadiens. Créations portables transformables, modelables et originales."
+    },
+    "manifesto": {
+      "title": "Manifeste — OYA Studio",
+      "description": "L'histoire de l'instinct Wild, de la foi Wander et du rituel Weaver. Une artiste brésilienne tisse ses racines en art au cœur du Canada."
+    },
+    "collection": {
+      "title": "Collection — OYA Studio",
+      "description": "Découvrez des boucles d'oreilles sculpturales en macramé — flexibles, remodelables et faites main pour celles qui co-créent leur propre style."
+    },
+    "contact": {
+      "title": "Contact — OYA Studio",
+      "description": "Contactez OYA Studio pour des commandes, collaborations, revendeurs ou un accès anticipé à la première collection de boucles en macramé."
+    }
   }
 }

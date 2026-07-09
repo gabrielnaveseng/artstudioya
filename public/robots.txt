@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gabrielnaveseng.github.io/artstudioya/sitemap.xml
