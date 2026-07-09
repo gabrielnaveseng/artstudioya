@@ -7,6 +7,7 @@
     "home": "Accueil",
     "manifesto": "Manifeste",
     "collection": "Collection",
+    "blog": "Blog",
     "contact": "Contact",
     "open": "Ouvrir le menu",
     "close": "Fermer le menu"
@@ -90,6 +91,15 @@
     "asideTitle": "Notes d'atelier",
     "asideText": "L'atelier prépare sa première ligne de boucles flexibles en macramé. Suivez le processus, les dates de lancement et les rituels en coulisses.",
     "location": "Canada"
+  },
+  "blog": {
+    "eyebrow": "Notes d'Atelier",
+    "title": "De l'atelier.",
+    "intro": "Processus, inspiration et rituels des coulisses de Studio OYA.",
+    "readMore": "Lire la suite",
+    "empty": "Aucun article pour l'instant — revenez bientôt.",
+    "notFound": "Article introuvable.",
+    "backToList": "Retour au blog"
   },
   "footer": {
     "copy": "Art vivant et mouvant, façonné par des racines tropicales, des paysages canadiens et une pure intuition.",

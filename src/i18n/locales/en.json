@@ -7,6 +7,7 @@
     "home": "Home",
     "manifesto": "Manifesto",
     "collection": "Collection",
+    "blog": "Blog",
     "contact": "Contact",
     "open": "Open menu",
     "close": "Close menu"
@@ -90,6 +91,15 @@
     "asideTitle": "Studio notes",
     "asideText": "The studio is preparing its first flexible macrame earring line. Follow along for process, release dates, and behind-the-scenes rituals.",
     "location": "Canada"
+  },
+  "blog": {
+    "eyebrow": "Studio Notes",
+    "title": "From the studio.",
+    "intro": "Process, inspiration, and behind-the-scenes rituals from Studio OYA.",
+    "readMore": "Read more",
+    "empty": "No posts yet — check back soon.",
+    "notFound": "Post not found.",
+    "backToList": "Back to blog"
   },
   "footer": {
     "copy": "Living, ever-changing art shaped by tropical roots, Canadian landscapes, and pure intuition.",

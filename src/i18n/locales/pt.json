@@ -7,6 +7,7 @@
     "home": "Início",
     "manifesto": "Manifesto",
     "collection": "Coleção",
+    "blog": "Blog",
     "contact": "Contato",
     "open": "Abrir menu",
     "close": "Fechar menu"
@@ -90,6 +91,15 @@
     "asideTitle": "Notas do estúdio",
     "asideText": "O estúdio está preparando sua primeira linha de brincos flexíveis em macramê. Acompanhe processos, datas de lançamento e rituais de bastidores.",
     "location": "Canadá"
+  },
+  "blog": {
+    "eyebrow": "Notas do Estúdio",
+    "title": "Do estúdio.",
+    "intro": "Processo, inspiração e rituais de bastidores do Studio OYA.",
+    "readMore": "Ler mais",
+    "empty": "Sem publicações ainda — volte em breve.",
+    "notFound": "Publicação não encontrada.",
+    "backToList": "Voltar ao blog"
   },
   "footer": {
     "copy": "Arte viva e mutável moldada por raízes tropicais, paisagens canadenses e pura intuição.",
