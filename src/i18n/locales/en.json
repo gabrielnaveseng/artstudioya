@@ -1,0 +1,99 @@
+{
+  "brand": {
+    "tagline": "living and adaptable art"
+  },
+  "nav": {
+    "aria": "Primary navigation",
+    "home": "Home",
+    "manifesto": "Manifesto",
+    "collection": "Collection",
+    "contact": "Contact",
+    "open": "Open menu",
+    "close": "Close menu"
+  },
+  "language": {
+    "aria": "Language selector"
+  },
+  "home": {
+    "eyebrow": "Tropical soul, creative and dreamy",
+    "title": "Living art created with intuition and intention",
+    "subtitle": "OYA Studio was born to reclaim our creative essence in a world immersed in screens and algorithms. Through unique, transformable pieces, we invite you to pause, co-create, and explore your own identity. A manifesto to the freedom of reinventing yourself every day. Original and adaptable creations.",
+    "ctaPrimary": "Explore collection",
+    "ctaSecondary": "Read manifesto",
+    "heroImageAlt": "Flexible macrame earring placeholder in an organic studio scene",
+    "productCalloutTitle": "Living and adaptable art",
+    "productCalloutText": "Light, handcrafted, moldable pieces, designed as a ritual to evolve alongside your moment.",
+    "manifestoTitle": "Three forces guide every piece.",
+    "manifestoIntro": "Wild is instinct. Wander is the faithful road. Weaver is the hand that ties the invisible into form.",
+    "collectionEyebrow": "LAUNCH",
+    "collectionTitle": "Remoldable macrame earrings",
+    "collectionIntro": "Each piece celebrates movement and transformation: moldable structure, lightness, versatility, and originality, entirely planned and handmade."
+  },
+  "about": {
+    "eyebrow": "About the artist",
+    "title": "A Brazilian artist weaving home into Canadian landscapes.",
+    "intro": "OYA Studio is a living space for creation, freedom, and continuous transformation.",
+    "imageAlt": "Conceptual portrait placeholder for the Studio Morphart artist",
+    "storyOne": "Born in Canada by the hands of a Brazilian artist, OYA Studio blossoms on the horizon where new beginnings awaken the deep desire to return to art. Here, handmade work is lived as a ritual of transformation, healing, and belonging.",
+    "storyTwo": "Between the rhythm of time and the silence of handmade work, we reclaim the inspiration that the excess of technology tries to silence. Our creations are not just adornments: they are invitations to freedom. Changeable pieces that shift with you, celebrating the power to co-create and the beauty of reinventing ourselves whenever the soul calls for it.",
+    "storyThree": "Our first collection features sculptural earrings in structured macrame. Designed as arcs, the pieces are intentionally flexible and remoldable, inviting you to bend, open, adjust, and co-create your own way of wearing them throughout life.",
+    "storyFour": "This work honors the protection of Santa Sara Kali, eternal symbol of open roads. We celebrate the courage to walk without a fixed destination and the strength to trust intuition as our most honest compass.",
+    "storyFive": "We look to tomorrow with the desire to expand this studio into a true space of welcome, self-care, and belonging. Our horizon is to weave a network of support and care for immigrants and creative minds, using the healing power of handmade art as a meeting point and place of transformation.",
+    "manifestoEyebrow": "Wild / Wander / Weaver",
+    "manifestoTitle": "The manifesto"
+  },
+  "manifesto": {
+    "wild": {
+      "label": "Instinct",
+      "title": "Wild",
+      "short": "Pure instinct, nature, and inspiration.",
+      "full": "Pure instinct, nature, and inspiration. The freedom to let tropical roots and all their vibrant energy find home in the deep green landscapes of Canada, where silence brings forth a deep look within, strengthening intuition."
+    },
+    "wander": {
+      "label": "Faith",
+      "title": "Wander",
+      "short": "The open road, the breath of the wind, and the soul's continuous movement.",
+      "full": "The open road, the breath of the wind, and the soul's continuous movement. Under the protection of Santa Sara Kali, walking without a fixed destination becomes an act of courageous surrender — allowing intuition to be the compass that guides every step of the way."
+    },
+    "weaver": {
+      "label": "Ritual",
+      "title": "Weaver",
+      "short": "The act of interlacing threads, sculpting paths by hand, and giving physical form to subtle ideas.",
+      "full": "The act of interlacing threads, sculpting paths by hand, and giving physical form to subtle ideas. Every knot becomes a ritual gesture with intention, translating memories, stories, and silences into living, ever-changing art."
+    }
+  },
+  "collection": {
+    "eyebrow": "Collection",
+    "title": "Flexible earrings for changing forms.",
+    "intro": "Each piece invites transformation. A light, malleable structure shaped to take on new forms in your hands and follow your daily rhythm."
+  },
+  "products": {
+    "arcSara": {
+      "name": "Arc of Sara",
+      "description": "Malleable macrame arc earring, versatile, light, and original, inspired by the wind of the road and the quiet strength of intuition."
+    }
+  },
+  "tags": {
+    "flexible": "Flexible",
+    "moldable": "Moldable",
+    "handcrafted": "Handcrafted",
+    "macrame": "Macrame"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Begin a thread.",
+    "intro": "For commissions, collaborations, stockists, or early access to the first earring line, send a note to the studio.",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "submit": "Send message",
+    "asideTitle": "Studio notes",
+    "asideText": "The studio is preparing its first flexible macrame earring line. Follow along for process, release dates, and behind-the-scenes rituals.",
+    "location": "Canada"
+  },
+  "footer": {
+    "copy": "Living, ever-changing art shaped by tropical roots, Canadian landscapes, and pure intuition.",
+    "visit": "Visit",
+    "connect": "Connect"
+  }
+}

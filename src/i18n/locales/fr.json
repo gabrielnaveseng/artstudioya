@@ -1,0 +1,99 @@
+{
+  "brand": {
+    "tagline": "art vivant et adaptable"
+  },
+  "nav": {
+    "aria": "Navigation principale",
+    "home": "Accueil",
+    "manifesto": "Manifeste",
+    "collection": "Collection",
+    "contact": "Contact",
+    "open": "Ouvrir le menu",
+    "close": "Fermer le menu"
+  },
+  "language": {
+    "aria": "Sélecteur de langue"
+  },
+  "home": {
+    "eyebrow": "Âme tropicale, créative et rêveuse",
+    "title": "Art vivant créé avec intuition et intention",
+    "subtitle": "OYA Studio naît pour réveiller notre essence créative dans un monde immergé dans les écrans et les algorithmes. À travers des pièces uniques et transformables, nous vous invitons à faire une pause, à co-créer et à explorer votre propre identité. Un manifeste pour la liberté de se réinventer chaque jour. Des créations originales et adaptables.",
+    "ctaPrimary": "Explorer la collection",
+    "ctaSecondary": "Lire le manifeste",
+    "heroImageAlt": "Image temporaire de boucle d'oreille flexible en macramé dans une scène de studio organique",
+    "productCalloutTitle": "Art vivant et adaptable",
+    "productCalloutText": "Des pièces légères, artisanales et modelables, pensées comme un rituel pour évoluer avec votre moment.",
+    "manifestoTitle": "Trois forces guident chaque pièce.",
+    "manifestoIntro": "Wild est l'instinct. Wander est la route confiante. Weaver est la main qui donne forme à l'invisible.",
+    "collectionEyebrow": "LANCEMENT",
+    "collectionTitle": "Boucles d'oreilles en macramé remodelables",
+    "collectionIntro": "Chaque pièce célèbre le mouvement et la transformation: structure modelable, légèreté, polyvalence et originalité, entièrement pensée et faite à la main."
+  },
+  "about": {
+    "eyebrow": "À propos de l'artiste",
+    "title": "Une artiste brésilienne tisse le foyer dans les paysages canadiens.",
+    "intro": "OYA Studio est un espace vivant de création, de liberté et de transformation continue.",
+    "imageAlt": "Portrait conceptuel temporaire de l'artiste de Studio Morphart",
+    "storyOne": "Né au Canada des mains d'une artiste brésilienne, OYA Studio s'épanouit à l'horizon où le renouveau éveille le désir profond de revenir à l'art. Ici, le geste manuel est vécu comme un rituel de transformation, de guérison et d'appartenance.",
+    "storyTwo": "Entre le rythme du temps et le silence du travail manuel, nous retrouvons l'inspiration que l'excès de technologie tente de faire taire. Nos créations ne sont pas de simples parures: elles sont des invitations à la liberté. Des pièces changeantes qui évoluent avec vous, célébrant le pouvoir de co-créer et la beauté de se réinventer chaque fois que l'âme le demande.",
+    "storyThree": "Notre première collection présente des boucles d'oreilles sculpturales en macramé structuré. Conçues en forme d'arc, les pièces sont intentionnellement flexibles et remodelables, vous invitant à plier, ouvrir, ajuster et co-créer votre propre façon de les porter tout au long de la vie.",
+    "storyFour": "Ce travail honore la protection de Santa Sara Kali, symbole éternel des chemins ouverts. Nous célébrons le courage de marcher sans destination fixe et la force de faire confiance à l'intuition comme notre boussole la plus honnête.",
+    "storyFive": "Nous regardons vers demain avec le désir d'étendre cet atelier en un véritable espace d'accueil, de soin de soi et d'appartenance. Notre horizon est de tisser un réseau de soutien et d'affection pour les immigrants et les esprits créatifs, en utilisant le pouvoir guérisseur de l'art manuel comme point de rencontre et de transformation.",
+    "manifestoEyebrow": "Wild / Wander / Weaver",
+    "manifestoTitle": "Le manifeste"
+  },
+  "manifesto": {
+    "wild": {
+      "label": "Instinct",
+      "title": "Wild",
+      "short": "L'instinct pur, la nature et l'inspiration.",
+      "full": "L'instinct pur, la nature et l'inspiration. La liberté de laisser les racines tropicales et toute leur énergie vibrante trouver refuge dans les paysages verts et profonds du Canada, là où le silence fait émerger un regard profond vers l'intérieur de soi, renforçant l'intuition."
+    },
+    "wander": {
+      "label": "Foi",
+      "title": "Wander",
+      "short": "La route ouverte, le souffle du vent et le mouvement continu de l'âme.",
+      "full": "La route ouverte, le souffle du vent et le mouvement continu de l'âme. Sous la protection de Santa Sara Kali, marcher sans destination fixe devient un acte d'abandon courageux — laissant l'intuition être la boussole qui guide chaque pas du chemin."
+    },
+    "weaver": {
+      "label": "Rituel",
+      "title": "Weaver",
+      "short": "L'acte d'entrelacer les fils, de sculpter des trajectoires avec les mains et de donner une forme physique à des idées subtiles.",
+      "full": "L'acte d'entrelacer les fils, de sculpter des trajectoires avec les mains et de donner une forme physique à des idées subtiles. Chaque nœud devient un geste rituel empreint d'intention, traduisant mémoires, histoires et silences en art vivant et mouvant."
+    }
+  },
+  "collection": {
+    "eyebrow": "Collection",
+    "title": "Des boucles flexibles pour des formes changeantes.",
+    "intro": "Chaque pièce invite à la transformation. Une structure légère et malléable, façonnée pour prendre de nouvelles formes entre vos mains et accompagner votre rythme quotidien."
+  },
+  "products": {
+    "arcSara": {
+      "name": "Arc de Sara",
+      "description": "Boucle d'oreille en macramé malléable, polyvalente, légère et originale, inspirée par le vent de la route et la force silencieuse de l'intuition."
+    }
+  },
+  "tags": {
+    "flexible": "Flexible",
+    "moldable": "Modelable",
+    "handcrafted": "Fait main",
+    "macrame": "Macramé"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Commencer un fil.",
+    "intro": "Pour les commandes, collaborations, revendeurs ou l'accès anticipé à la première ligne de boucles, envoyez un message à l'atelier.",
+    "name": "Nom",
+    "email": "Email",
+    "message": "Message",
+    "submit": "Envoyer",
+    "asideTitle": "Notes d'atelier",
+    "asideText": "L'atelier prépare sa première ligne de boucles flexibles en macramé. Suivez le processus, les dates de lancement et les rituels en coulisses.",
+    "location": "Canada"
+  },
+  "footer": {
+    "copy": "Art vivant et mouvant, façonné par des racines tropicales, des paysages canadiens et une pure intuition.",
+    "visit": "Visiter",
+    "connect": "Connecter"
+  }
+}

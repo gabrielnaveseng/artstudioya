@@ -1,0 +1,99 @@
+{
+  "brand": {
+    "tagline": "arte viva e adaptável"
+  },
+  "nav": {
+    "aria": "Navegação principal",
+    "home": "Início",
+    "manifesto": "Manifesto",
+    "collection": "Coleção",
+    "contact": "Contato",
+    "open": "Abrir menu",
+    "close": "Fechar menu"
+  },
+  "language": {
+    "aria": "Seletor de idioma"
+  },
+  "home": {
+    "eyebrow": "alma tropical, criativa e sonhadora",
+    "title": "Arte viva criada com intuição e intenção",
+    "subtitle": "O OYA Studio nasce para resgatar a nossa essência criativa em um mundo imerso em telas e algoritmos. Através de peças únicas e transformáveis, convidamos você a pausar, co-criar e explorar a sua própria identidade. Um manifesto à liberdade de se reinventar todos os dias. Criações originais e adaptáveis.",
+    "ctaPrimary": "Explorar coleção",
+    "ctaSecondary": "Ler manifesto",
+    "heroImageAlt": "Placeholder de brinco flexível em macramê em uma cena orgânica de estúdio",
+    "productCalloutTitle": "Arte viva e adaptável",
+    "productCalloutText": "Peças leves, artesanais e moldáveis, pensadas como um ritual para evoluir junto com o seu momento.",
+    "manifestoTitle": "Três forças guiam cada peça.",
+    "manifestoIntro": "Wild é o instinto. Wander é a estrada com fé. Weaver é a mão que transforma o invisível em forma.",
+    "collectionEyebrow": "LANÇAMENTO",
+    "collectionTitle": "Brincos de macramê remodeláveis",
+    "collectionIntro": "Cada peça celebra o movimento e transformação: estrutura moldável, leveza, versatilidade e originalidade, planejada e feita inteiramente à mão."
+  },
+  "about": {
+    "eyebrow": "Sobre a artista",
+    "title": "Uma artista brasileira tecendo lar nas paisagens canadenses.",
+    "intro": "OYA Studio é um espaço vivo de criação, liberdade e contínua transformação.",
+    "imageAlt": "Placeholder conceitual de retrato da artista do Studio Morphart",
+    "storyOne": "Nascido no Canadá pelas mãos de uma artista brasileira, o OYA Studio floresce no horizonte onde o recomeço desperta o desejo profundo de retornar à arte. Aqui, o fazer manual é vivido como um ritual de transformação, cura e pertencimento.",
+    "storyTwo": "Entre o ritmo do tempo e o silêncio do fazer manual, resgatamos a inspiração que o excesso de tecnologia tenta silenciar. Nossas criações não são apenas adornos: são convites à liberdade. Peças mutáveis que mudam com você, celebrando o poder de co-criar e a beleza de nos reinventarmos sempre que a alma pedir.",
+    "storyThree": "Nossa primeira coleção apresenta brincos esculturais em macramê estruturado. Concebidas em formato de arco, as peças são intencionalmente flexíveis e remodeláveis, convidando você a dobrar, abrir, ajustar e co-criar a sua própria forma de usar ao longo da vida.",
+    "storyFour": "Este trabalho honra a proteção de Santa Sara Kali, símbolo eterno dos caminhos abertos. Celebramos a coragem de caminhar sem um destino fixo e a força de confiar na intuição como a nossa bússola mais honesta.",
+    "storyFive": "Olhamos para o amanhã com o desejo de expandir este estúdio em um verdadeiro espaço de acolhimento, autocuidado e pertencimento. Nosso horizonte é tecer uma rede de suporte e afeto para imigrantes e mentes criativas, utilizando o poder curativo da arte manual como ponto de encontro e transformação.",
+    "manifestoEyebrow": "Wild / Wander / Weaver",
+    "manifestoTitle": "O manifesto"
+  },
+  "manifesto": {
+    "wild": {
+      "label": "Instinto",
+      "title": "Wild",
+      "short": "O instinto puro, a natureza e a inspiração.",
+      "full": "O instinto puro, a natureza e a inspiração. A liberdade de permitir que as raízes tropicais e toda sua energia vibrante encontrem morada nas paisagens verdes e profundas do Canadá, onde o silêncio aflora um olhar profundo para dentro de si, fortalecendo a intuição."
+    },
+    "wander": {
+      "label": "Fé",
+      "title": "Wander",
+      "short": "A estrada aberta, o sopro do vento e o movimento contínuo da alma.",
+      "full": "A estrada aberta, o sopro do vento e o movimento contínuo da alma. Sob a proteção de Santa Sara Kali, caminhar sem um destino rígido se torna um ato de corajosa entrega — permitindo que a intuição seja a bússola que guia cada passo do caminho."
+    },
+    "weaver": {
+      "label": "Ritual",
+      "title": "Weaver",
+      "short": "O ato de entrelaçar fios, esculpir trajetórias com as mãos e dar forma física a ideias sutis.",
+      "full": "O ato de entrelaçar fios, esculpir trajetórias com as mãos e dar forma física a ideias sutis. Cada nó se transforma em um gesto ritualístico com intenção, traduzindo memórias, histórias e silêncios em arte viva e mutável."
+    }
+  },
+  "collection": {
+    "eyebrow": "Coleção",
+    "title": "Brincos flexíveis para formas em movimento.",
+    "intro": "Cada peça convida à transformação. Uma estrutura leve e maleável moldada para ganhar novas formas nas suas mãos e acompanhar o seu ritmo diário."
+  },
+  "products": {
+    "arcSara": {
+      "name": "Arco de Sara",
+      "description": "Brinco arco de macramê maleável, versátil, leve e original inspirado no vento da estrada e na força silenciosa da intuição."
+    }
+  },
+  "tags": {
+    "flexible": "Flexível",
+    "moldable": "Moldável",
+    "handcrafted": "Feito à mão",
+    "macrame": "Macramê"
+  },
+  "contact": {
+    "eyebrow": "Contato",
+    "title": "Comece um fio.",
+    "intro": "Para encomendas, colaborações, lojistas ou acesso antecipado à primeira linha de brincos, envie uma mensagem ao estúdio.",
+    "name": "Nome",
+    "email": "Email",
+    "message": "Mensagem",
+    "submit": "Enviar mensagem",
+    "asideTitle": "Notas do estúdio",
+    "asideText": "O estúdio está preparando sua primeira linha de brincos flexíveis em macramê. Acompanhe processos, datas de lançamento e rituais de bastidores.",
+    "location": "Canadá"
+  },
+  "footer": {
+    "copy": "Arte viva e mutável moldada por raízes tropicais, paisagens canadenses e pura intuição.",
+    "visit": "Visite",
+    "connect": "Conecte"
+  }
+}
