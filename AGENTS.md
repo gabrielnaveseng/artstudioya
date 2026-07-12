@@ -7,7 +7,7 @@ Canonical reference for AI coding agents (Copilot, Cursor, Claude, Codex, etc.).
 ## Project overview
 **Studio OYA** is a static portfolio / e-commerce showcase for handcrafted macramé jewellery, with a bilingual-plus blog. Deployed to GitHub Pages. No backend, no database.
 
-Repository: `gabrielnaveseng/artstudioya`
+Repository: `gabrielnaveseng/artstudioya`  
 Live URL: `https://gabrielnaveseng.github.io/artstudioya/`
 
 ---
@@ -48,7 +48,8 @@ Full file tree lives in the repo — this is the map of *what each area is respo
 | `src/components/ui/` | Stateless, reusable primitives (`Section`, `ButtonLink`, `OrganicThread`) |
 | `src/features/products/` | `ProductCard` — renders a single `Product` |
 | `src/features/blog/` | Blog system: `types.ts`, `loader.ts` (markdown → `BlogPost[]`), `BlogCard`, `VideoEmbed` |
-| `src/pages/` | One component per route: Home, Collection, About, Contact, Blog, BlogPost |
+| `src/features/atelier/` | Interactive atelier for designing custom earrings |
+| `src/pages/` | One component per route: Home, Collection, About, Contact, Blog, BlogPost, Atelier |
 | `src/data/products.ts` | Static `Product[]` catalogue |
 | `src/content/blog/{en,fr,pt}/*.md` | Blog post content — one markdown file per locale per slug |
 | `src/i18n/` | i18next init (`config.ts`) + locale JSON files |
@@ -78,7 +79,7 @@ Token names in use: colours `bark`, `canopy`, `moss`, `fern`, `clay`, `ember`, `
 ## Internationalisation (i18n)
 - Languages: **English (`en`)**, **French (`fr`)**, **Portuguese (`pt`)** — see `src/i18n/config.ts`.
 - Default / fallback: `en`. Preference persisted in `localStorage` key `studio-oya-language`.
-- **Rule — three-locale parity:** every new translation key must be added to `en.json`, `fr.json`, **and** `pt.json`. Dot-notation namespaced by feature (`nav.home`, `products.arcSara.name`, `seo.collection.title`).
+- **Rule — three-locale parity:** every new translation key must be added to `en.json`, `fr.json`, **and** `pt.json`. Dot-notation namespaced by feature (`nav.home`, `products.arcSara.name`, `seo.collection.title`, `atelier.title`).
 
 ---
 
