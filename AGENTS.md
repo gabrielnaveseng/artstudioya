@@ -1,11 +1,11 @@
 # AGENTS.md — Studio OYA
 
-Canonical reference for AI coding agents (Copilot, Cursor, Claude, Codex, etc.).
+Canonical reference for AI coding agents (Copilot, Cursor, Claude, Codex, etc.). Other instruction files (`.github/copilot-instructions.md`, `prompts/*.md`) are quick pointers back to this file — update **this file first**.
 
 ---
 
 ## Project overview
-**Studio OYA** is a static portfolio / e-commerce showcase for handcrafted macramé jewellery. Deployed to GitHub Pages. No backend, no database.
+**Studio OYA** is a static portfolio / e-commerce showcase for handcrafted macramé jewellery, with a bilingual-plus blog. Deployed to GitHub Pages. No backend, no database.
 
 Repository: `gabrielnaveseng/artstudioya`
 Live URL: `https://gabrielnaveseng.github.io/artstudioya/`
@@ -23,52 +23,40 @@ Live URL: `https://gabrielnaveseng.github.io/artstudioya/`
 | Translations | i18next + react-i18next |
 | Animation | framer-motion |
 | Icons | lucide-react |
+| Markdown | react-markdown + remark-gfm + rehype-sanitize |
 | Utilities | clsx |
 
 ---
 
 ## Development commands
 ```bash
-npm run dev      # Vite dev server (base = /)
-npm run build    # tsc && vite build (base = /artstudioya/)
-npm run preview  # serve the production dist/ locally
+npm run dev        # Vite dev server (base = /)
+npm run build      # tsc && vite build (base = /artstudioya/)
+npm run prerender  # post-build: injects per-route SEO head into dist/ (see below)
+npm run preview    # serve the production dist/ locally
 ```
 
 ---
 
-## Source structure
-```
-src/
-  app/
-    App.tsx              # router root, imports all pages
-  components/
-    layout/
-      Layout.tsx         # shell (header + outlet + footer)
-      Header.tsx         # nav, language switcher
-      Footer.tsx
-    ui/                  # reusable, stateless primitives
-      Section.tsx
-      ButtonLink.tsx
-      OrganicThread.tsx  # SVG decorative element
-  features/
-    products/
-      ProductCard.tsx    # renders a single Product
-  pages/
-    HomePage.tsx
-    CollectionPage.tsx
-    AboutPage.tsx
-    ContactPage.tsx
-  data/
-    products.ts          # Product[] static array
-  i18n/
-    config.ts            # i18next init, language list, localStorage persistence
-    locales/
-      en.json
-      fr.json
-      pt.json
-  styles/
-    index.css            # Tailwind directives + global base styles
-```
+## Architecture at a glance
+Full file tree lives in the repo — this is the map of *what each area is responsible for*:
+
+| Path | Responsibility |
+|---|---|
+| `src/app/App.tsx` | Router root; every route is declared here |
+| `src/components/layout/` | Page shell — `Layout`, `Header` (nav + language switcher), `Footer` |
+| `src/components/ui/` | Stateless, reusable primitives (`Section`, `ButtonLink`, `OrganicThread`) |
+| `src/features/products/` | `ProductCard` — renders a single `Product` |
+| `src/features/blog/` | Blog system: `types.ts`, `loader.ts` (markdown → `BlogPost[]`), `BlogCard`, `VideoEmbed` |
+| `src/pages/` | One component per route: Home, Collection, About, Contact, Blog, BlogPost |
+| `src/data/products.ts` | Static `Product[]` catalogue |
+| `src/content/blog/{en,fr,pt}/*.md` | Blog post content — one markdown file per locale per slug |
+| `src/i18n/` | i18next init (`config.ts`) + locale JSON files |
+| `src/hooks/useSeoMeta.ts` | Sets per-route `document.title` / meta tags client-side (for SPA navigation) |
+| `scripts/prerender.mjs` | Post-`vite build` step: injects route-specific SEO head (title/description/OG/Twitter/canonical/hreflang/JSON-LD) into static HTML so crawlers don't need JS |
+| `src/styles/index.css` | Tailwind directives + global base styles |
+
+When adding a new route, update: `src/app/App.tsx`, `src/hooks/useSeoMeta.ts` (`ROUTE_TO_PAGE`), `scripts/prerender.mjs` (`ROUTES`), and the `seo.<page>` keys in all three locale files.
 
 ---
 
@@ -80,74 +68,38 @@ src/
 
 ---
 
-## Tailwind design tokens
-### Colours
-| Name | Hex | Usage |
-|---|---|---|
-| `bark` | `#2f261f` | Default body text |
-| `canopy` | `#173f35` | Primary brand green |
-| `moss` | `#7d8c54` | Muted green accent |
-| `fern` | `#c7d29a` | Light green accent |
-| `clay` | `#b75f3d` | Terracotta accent |
-| `ember` | `#d89262` | Warm highlight |
-| `river` | `#457b83` | Teal accent |
-| `mist` | `#f3efe6` | Card / surface background |
-| `linen` | `#fbf7ec` | Page background |
-| `ink` | `#191614` | Near-black |
+## Styling
+Design tokens (colours, font families, shadows, background pattern, animations) are defined in [tailwind.config.js](tailwind.config.js) — treat it as the source of truth rather than duplicating values here.
 
-Opacity is extended with a full 0–100 integer scale (e.g. `text-bark/72`).
-
-### Typography
-| Class | Family |
-|---|---|
-| `font-display` | Cormorant Garamond, Georgia, serif |
-| `font-sans` | Inter, ui-sans-serif, system-ui |
-
-### Utilities
-- `shadow-soft` — card shadow
-- `shadow-glow` — ember glow
-- `bg-weave` — subtle diagonal brand pattern
+Token names in use: colours `bark`, `canopy`, `moss`, `fern`, `clay`, `ember`, `river`, `mist`, `linen`, `ink`; fonts `font-display` (headings) / `font-sans` (body); shadows `shadow-soft` / `shadow-glow`; background `bg-weave`. Opacity is extended to a full 0–100 scale (e.g. `text-bark/72`).
 
 ---
 
 ## Internationalisation (i18n)
-- Languages: **English (`en`)**, **French (`fr`)**, **Portuguese (`pt`)**
-- Default / fallback: `en`
-- Language preference persisted in `localStorage` key `studio-oya-language`
-
-### Rule — three-locale parity
-> **Every new translation key must be added to all three locale files: `en.json`, `fr.json`, and `pt.json`.**
-
-Keys use dot-notation namespaced by feature:
-```
-nav.home
-home.ctaPrimary
-products.arcSara.name
-tags.flexible
-```
+- Languages: **English (`en`)**, **French (`fr`)**, **Portuguese (`pt`)** — see `src/i18n/config.ts`.
+- Default / fallback: `en`. Preference persisted in `localStorage` key `studio-oya-language`.
+- **Rule — three-locale parity:** every new translation key must be added to `en.json`, `fr.json`, **and** `pt.json`. Dot-notation namespaced by feature (`nav.home`, `products.arcSara.name`, `seo.collection.title`).
 
 ---
 
-## Data patterns
+## Data & content patterns
 
 ### Products
-Defined in `src/data/products.ts`:
+`src/data/products.ts` exports `Product[]`:
 ```ts
 export type Product = {
-  id: string           // kebab-case slug
-  image: string        // absolute URL built with BASE_URL
-  translationKey: string  // e.g. "products.arcSara"
-  tags: string[]       // keys into the "tags" i18n namespace
+  id: string              // kebab-case slug
+  image: string           // `${import.meta.env.BASE_URL}images/…`
+  translationKey: string  // e.g. "products.arcSara" → resolves .name / .description
+  tags: string[]          // keys into the "tags" i18n namespace
 }
-
-export const products: Product[] = [ … ]
 ```
 
-- **Image paths** must use `import.meta.env.BASE_URL`:
-  ```ts
-  image: `${import.meta.env.BASE_URL}images/my-piece.png`
-  ```
-- **`translationKey`** resolves to `.name` and `.description` in each locale.
+### Blog
+- Content: `src/content/blog/{lang}/{slug}.md` — one file per locale per post, with frontmatter (`title`, `date`, `excerpt`, `coverImage`) plus a markdown body.
+- Loading: `src/features/blog/loader.ts` reads all files at build time via `import.meta.glob`, parses frontmatter itself (no external frontmatter library), groups by slug, and falls back to the `en` version when a locale is missing.
+- Rendering: `BlogPostPage` renders the body with `react-markdown` + `remark-gfm`, sanitized via `rehype-sanitize`. Videos are YouTube/Vimeo embeds only (`VideoEmbed`), never raw `<iframe>`/HTML in markdown. Cover/inline images use `import.meta.env.BASE_URL`.
+- Routes: `/blog` (list, `BlogPage`) and `/blog/:slug` (detail, `BlogPostPage`).
 
 ---
 
@@ -156,3 +108,9 @@ export const products: Product[] = [ … ]
 2. **No runtime secrets.** `.env` variables are baked in at build time and visible in the bundle — do not store tokens or credentials.
 3. **Asset base.** Production base is `/artstudioya/`. Always reference public assets via `import.meta.env.BASE_URL`, never hardcoded absolute paths.
 4. **No new dependencies without discussion.** Prefer utilities already in the stack (clsx, framer-motion, lucide-react) before adding new packages.
+5. **Markdown content must stay sanitized.** Don't remove `rehype-sanitize` or allow raw HTML/iframes through blog content.
+
+---
+
+## Keeping this file up to date
+A GitHub Actions workflow ([.github/workflows/docs-agent.yml](.github/workflows/docs-agent.yml)) runs after PRs are merged to `main`. When a merged PR looks like it changed user-facing behaviour or the architecture described above, it opens a documentation PR proposing updates to this file for a maintainer to review and approve — it never commits directly to `main`. See that workflow for the exact trigger rules and override labels (`docs:skip`, `docs:force`).
