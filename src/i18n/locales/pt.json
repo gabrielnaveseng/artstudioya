@@ -7,6 +7,7 @@
     "home": "Início",
     "manifesto": "Manifesto",
     "collection": "Coleção",
+    "atelier": "Ateliê",
     "blog": "Blog",
     "contact": "Contato",
     "open": "Abrir menu",
@@ -101,6 +102,49 @@
     "notFound": "Publicação não encontrada.",
     "backToList": "Voltar ao blog"
   },
+  "atelier": {
+    "eyebrow": "Ateliê interativo",
+    "title": "Modele o seu próprio brinco.",
+    "intro": "Molde o fio, escolha as cores, espalhe pedras e selecione o metal. Um caderno de criação vivo que celebra a liberdade criativa e a alma artesanal do macramê.",
+    "moldTitle": "Modele a forma",
+    "moldHint": "A peça é maleável — remodele com um toque.",
+    "shapes": {
+      "arc": "Arco",
+      "circle": "Círculo",
+      "heart": "Coração",
+      "star": "Estrela",
+      "teardrop": "Folha",
+      "flower": "Flor"
+    },
+    "threadTitle": "Cor do fio",
+    "materialTitle": "Material da base",
+    "materials": {
+      "silver": "Prata",
+      "steel": "Aço cirúrgico"
+    },
+    "stonesTitle": "Pedras decorativas",
+    "stoneTypeTitle": "Formato da pedra",
+    "stoneColorTitle": "Cor da pedra",
+    "stoneTypes": {
+      "round": "Redonda",
+      "teardrop": "Gota",
+      "marquise": "Marquise",
+      "square": "Quadrada"
+    },
+    "modeAdd": "Adicionar",
+    "modeRemove": "Remover",
+    "modeHint": "Toque no brinco para colocar uma pedra, arraste para reposicionar, ou mude para remover.",
+    "clearStones": "Limpar pedras",
+    "randomize": "Surpreenda-me",
+    "reset": "Redefinir",
+    "placeHint": "Toque no brinco para adicionar uma pedra",
+    "canvasAria": "Tela interativa de criação de brinco",
+    "stoneAria": "Pedra decorativa — toque para selecionar ou remover",
+    "summaryShape": "Forma",
+    "summaryThread": "Fio",
+    "summaryMaterial": "Base",
+    "summaryStones": "Pedras"
+  },
   "footer": {
     "copy": "Arte viva e mutável moldada por raízes tropicais, paisagens canadenses e pura intuição.",
     "visit": "Visite",
@@ -123,6 +167,10 @@
     "contact": {
       "title": "Contato — OYA Studio",
       "description": "Entre em contato com o OYA Studio para encomendas, colaborações, lojistas ou acesso antecipado à primeira coleção de brincos em macramê."
+    },
+    "atelier": {
+      "title": "Ateliê — Crie o seu brinco | OYA Studio",
+      "description": "Modele o seu brinco de macramê: transforme a forma, escolha as cores do fio, adicione pedras decorativas e selecione prata ou aço cirúrgico neste ateliê interativo."
     }
   }
 }

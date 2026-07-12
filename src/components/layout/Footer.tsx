@@ -17,6 +17,7 @@ export function Footer() {
           <div className="mt-4 grid gap-3 text-sm text-linen/75">
             <Link to="/manifesto">{t('nav.manifesto')}</Link>
             <Link to="/collection">{t('nav.collection')}</Link>
+            <Link to="/atelier">{t('nav.atelier')}</Link>
             <Link to="/contact">{t('nav.contact')}</Link>
           </div>
         </div>

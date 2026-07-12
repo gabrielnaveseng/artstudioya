@@ -7,6 +7,7 @@
     "home": "Home",
     "manifesto": "Manifesto",
     "collection": "Collection",
+    "atelier": "Atelier",
     "blog": "Blog",
     "contact": "Contact",
     "open": "Open menu",
@@ -100,13 +101,54 @@
     "empty": "No posts yet — check back soon.",
     "notFound": "Post not found.",
     "backToList": "Back to blog"
+  },  "atelier": {
+    "eyebrow": "Interactive atelier",
+    "title": "Mold your own earring.",
+    "intro": "Shape the thread, choose its colours, scatter stones, and pick the metal. A living sketchpad that celebrates creative freedom and the handcrafted soul of macramé.",
+    "moldTitle": "Mold the form",
+    "moldHint": "The piece is malleable — reshape it with a tap.",
+    "shapes": {
+      "arc": "Arc",
+      "circle": "Circle",
+      "heart": "Heart",
+      "star": "Star",
+      "teardrop": "Leaf",
+      "flower": "Flower"
+    },
+    "threadTitle": "Thread colour",
+    "materialTitle": "Base material",
+    "materials": {
+      "silver": "Silver",
+      "steel": "Surgical steel"
+    },
+    "stonesTitle": "Decorative stones",
+    "stoneTypeTitle": "Stone shape",
+    "stoneColorTitle": "Stone colour",
+    "stoneTypes": {
+      "round": "Round",
+      "teardrop": "Teardrop",
+      "marquise": "Marquise",
+      "square": "Square"
+    },
+    "modeAdd": "Add",
+    "modeRemove": "Remove",
+    "modeHint": "Tap the earring to place a stone, drag to reposition, or switch to remove.",
+    "clearStones": "Clear stones",
+    "randomize": "Surprise me",
+    "reset": "Reset",
+    "placeHint": "Tap the earring to add a stone",
+    "canvasAria": "Interactive earring designer canvas",
+    "stoneAria": "Decorative stone — tap to select or remove",
+    "summaryShape": "Shape",
+    "summaryThread": "Thread",
+    "summaryMaterial": "Base",
+    "summaryStones": "Stones"
   },
   "footer": {
     "copy": "Living, ever-changing art shaped by tropical roots, Canadian landscapes, and pure intuition.",
     "visit": "Visit",
     "connect": "Connect"
-  },
-  "seo": {
+  },  "seo": {
     "siteName": "OYA Studio",
     "home": {
       "title": "OYA Studio — Living and Adaptable Art",
@@ -123,6 +165,10 @@
     "contact": {
       "title": "Contact — OYA Studio",
       "description": "Connect with OYA Studio for commissions, collaborations, stockists, or early access to the first macramé earring collection."
+    },
+    "atelier": {
+      "title": "Atelier — Design Your Earring | OYA Studio",
+      "description": "Mold your own macramé earring: reshape the form, choose thread colours, add decorative stones, and pick silver or surgical steel in this interactive atelier."
     }
   }
 }

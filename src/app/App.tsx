@@ -1,6 +1,7 @@
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import { Layout } from '../components/layout/Layout'
 import { AboutPage } from '../pages/AboutPage'
+import { AtelierPage } from '../pages/AtelierPage'
 import { BlogPage } from '../pages/BlogPage'
 import { BlogPostPage } from '../pages/BlogPostPage'
 import { CollectionPage } from '../pages/CollectionPage'
@@ -15,6 +16,7 @@ export function App() {
           <Route index element={<HomePage />} />
           <Route path="manifesto" element={<AboutPage />} />
           <Route path="collection" element={<CollectionPage />} />
+          <Route path="atelier" element={<AtelierPage />} />
           <Route path="contact" element={<ContactPage />} />
           <Route path="blog" element={<BlogPage />} />
           <Route path="blog/:slug" element={<BlogPostPage />} />
