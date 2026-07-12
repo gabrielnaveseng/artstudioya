@@ -34,6 +34,7 @@ const ROUTES = [
   { path: '/',           page: 'home',       distDir: '.'          },
   { path: '/manifesto',  page: 'manifesto',  distDir: 'manifesto'  },
   { path: '/collection', page: 'collection', distDir: 'collection' },
+  { path: '/atelier',    page: 'atelier',    distDir: 'atelier'    },
   { path: '/contact',    page: 'contact',    distDir: 'contact'    },
 ]
 

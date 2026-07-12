@@ -6,6 +6,7 @@ const ROUTE_TO_PAGE: Record<string, string> = {
   '/': 'home',
   '/manifesto': 'manifesto',
   '/collection': 'collection',
+  '/atelier': 'atelier',
   '/contact': 'contact',
 }
 

@@ -8,6 +8,7 @@ const navItems = [
   { to: '/', key: 'nav.home' },
   { to: '/manifesto', key: 'nav.manifesto' },
   { to: '/collection', key: 'nav.collection' },
+  { to: '/atelier', key: 'nav.atelier' },
   { to: '/blog', key: 'nav.blog' },
   { to: '/contact', key: 'nav.contact' },
 ]

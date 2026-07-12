@@ -7,6 +7,7 @@
     "home": "Accueil",
     "manifesto": "Manifeste",
     "collection": "Collection",
+    "atelier": "Atelier",
     "blog": "Blog",
     "contact": "Contact",
     "open": "Ouvrir le menu",
@@ -101,6 +102,49 @@
     "notFound": "Article introuvable.",
     "backToList": "Retour au blog"
   },
+  "atelier": {
+    "eyebrow": "Atelier interactif",
+    "title": "Modelez votre propre boucle.",
+    "intro": "Façonnez le fil, choisissez ses couleurs, parsemez des pierres et sélectionnez le métal. Un carnet de croquis vivant qui célèbre la liberté créative et l'âme artisanale du macramé.",
+    "moldTitle": "Modelez la forme",
+    "moldHint": "La pièce est malléable — remodelez-la d'un geste.",
+    "shapes": {
+      "arc": "Arc",
+      "circle": "Cercle",
+      "heart": "Cœur",
+      "star": "Étoile",
+      "teardrop": "Feuille",
+      "flower": "Fleur"
+    },
+    "threadTitle": "Couleur du fil",
+    "materialTitle": "Matériau de base",
+    "materials": {
+      "silver": "Argent",
+      "steel": "Acier chirurgical"
+    },
+    "stonesTitle": "Pierres décoratives",
+    "stoneTypeTitle": "Forme de la pierre",
+    "stoneColorTitle": "Couleur de la pierre",
+    "stoneTypes": {
+      "round": "Ronde",
+      "teardrop": "Goutte",
+      "marquise": "Marquise",
+      "square": "Carrée"
+    },
+    "modeAdd": "Ajouter",
+    "modeRemove": "Retirer",
+    "modeHint": "Touchez la boucle pour poser une pierre, glissez pour la déplacer, ou passez en mode retrait.",
+    "clearStones": "Effacer les pierres",
+    "randomize": "Surprenez-moi",
+    "reset": "Réinitialiser",
+    "placeHint": "Touchez la boucle pour ajouter une pierre",
+    "canvasAria": "Toile interactive de conception de boucle d'oreille",
+    "stoneAria": "Pierre décorative — touchez pour sélectionner ou retirer",
+    "summaryShape": "Forme",
+    "summaryThread": "Fil",
+    "summaryMaterial": "Base",
+    "summaryStones": "Pierres"
+  },
   "footer": {
     "copy": "Art vivant et mouvant, façonné par des racines tropicales, des paysages canadiens et une pure intuition.",
     "visit": "Visiter",
@@ -123,6 +167,10 @@
     "contact": {
       "title": "Contact — OYA Studio",
       "description": "Contactez OYA Studio pour des commandes, collaborations, revendeurs ou un accès anticipé à la première collection de boucles en macramé."
+    },
+    "atelier": {
+      "title": "Atelier — Créez votre boucle | OYA Studio",
+      "description": "Modelez votre boucle en macramé : transformez la forme, choisissez les couleurs du fil, ajoutez des pierres décoratives et sélectionnez l'argent ou l'acier chirurgical dans cet atelier interactif."
     }
   }
 }
