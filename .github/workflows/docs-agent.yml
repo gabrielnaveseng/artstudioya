@@ -130,7 +130,7 @@ jobs:
 
       - name: Run AI inference
         id: inference
-        uses: actions/ai-inference@v1
+        uses: actions/ai-inference@v2
         with:
           prompt-file: docs-agent-prompt.txt
           system-prompt-file: .github/docs-agent/system-prompt.md
@@ -149,11 +149,33 @@ jobs:
             exit 0
           fi
 
+          if ! grep -q '^===AGENTS\.MD===$' "$RESPONSE_FILE" || ! grep -q '^===RATIONALE===$' "$RESPONSE_FILE"; then
+            echo "::warning::Docs agent response is missing required markers (possible truncation). Skipping automated PR."
+            echo "no_change=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
           awk '/^===AGENTS\.MD===$/{flag=1; next} /^===RATIONALE===$/{flag=0} flag' "$RESPONSE_FILE" > AGENTS.md.new
           awk '/^===RATIONALE===$/{flag=1; next} flag' "$RESPONSE_FILE" > rationale.md
 
           if [ ! -s AGENTS.md.new ] || ! head -1 AGENTS.md.new | grep -q '^# AGENTS.md'; then
             echo "::warning::Docs agent response did not match the expected format; skipping automated PR. Manual review of documentation is recommended."
+            echo "no_change=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          if [ ! -s rationale.md ]; then
+            echo "::warning::Docs agent rationale section is empty (possible truncation). Skipping automated PR."
+            echo "no_change=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          current_lines=$(wc -l < AGENTS.md | tr -d ' ')
+          candidate_lines=$(wc -l < AGENTS.md.new | tr -d ' ')
+          min_lines=$(( current_lines * 60 / 100 ))
+
+          if [ "$candidate_lines" -lt "$min_lines" ]; then
+            echo "::warning::Docs agent output seems truncated (candidate AGENTS.md has $candidate_lines lines, expected at least $min_lines). Skipping automated PR."
             echo "no_change=true" >> "$GITHUB_OUTPUT"
             exit 0
           fi
@@ -173,7 +195,7 @@ jobs:
 
       - name: Create documentation pull request
         if: steps.apply.outputs.no_change != 'true'
-        uses: peter-evans/create-pull-request@v7
+        uses: peter-evans/create-pull-request@v8
         with:
           add-paths: AGENTS.md
           commit-message: "docs: update AGENTS.md after #${{ needs.classify.outputs.pr_number }}"
