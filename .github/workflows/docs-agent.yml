@@ -1,0 +1,186 @@
+name: Docs agent (post-merge)
+
+# Runs after a pull request into main is closed. If the PR was merged and looks
+# like it changed user-facing behaviour or the architecture described in
+# AGENTS.md, an AI agent drafts an updated AGENTS.md and opens a documentation
+# PR for a maintainer to review and approve. It never commits directly to main.
+#
+# Manual override labels on the source PR:
+#   docs:skip  — never run the agent for this PR
+#   docs:force — always run the agent for this PR, even if no watched path changed
+#
+# workflow_dispatch lets a maintainer re-run the agent against a past PR number.
+
+on:
+  pull_request:
+    types: [closed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      pr_number:
+        description: "PR number to (re-)evaluate"
+        required: true
+
+permissions:
+  contents: read
+  pull-requests: read
+
+concurrency:
+  group: docs-agent-${{ github.event.pull_request.number || inputs.pr_number }}
+  cancel-in-progress: true
+
+jobs:
+  classify:
+    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.merged == true
+    runs-on: ubuntu-latest
+    outputs:
+      should_run: ${{ steps.decide.outputs.should_run }}
+      pr_number: ${{ steps.decide.outputs.pr_number }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Decide whether docs need review
+        id: decide
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_NUMBER: ${{ github.event.pull_request.number || inputs.pr_number }}
+          HAS_SKIP_LABEL: ${{ contains(github.event.pull_request.labels.*.name, 'docs:skip') }}
+          HAS_FORCE_LABEL: ${{ contains(github.event.pull_request.labels.*.name, 'docs:force') }}
+        run: |
+          echo "pr_number=$PR_NUMBER" >> "$GITHUB_OUTPUT"
+
+          if [ "$HAS_SKIP_LABEL" = "true" ]; then
+            echo "Skipping: PR has 'docs:skip' label."
+            echo "should_run=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          if [ "$HAS_FORCE_LABEL" = "true" ]; then
+            echo "Running: PR has 'docs:force' label."
+            echo "should_run=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          gh pr view "$PR_NUMBER" --json files --jq '.files[].path' > changed_files.txt
+          echo "Changed files:"
+          cat changed_files.txt
+
+          # Paths whose behaviour AGENTS.md documents. Keep in sync with the
+          # "Architecture at a glance" table in AGENTS.md.
+          PATTERN='^src/pages/|^src/app/App\.tsx$|^src/features/|^src/data/|^src/i18n/locales/|^src/content/blog/|^src/hooks/|^scripts/|^package\.json$'
+
+          if grep -Eq "$PATTERN" changed_files.txt; then
+            echo "Running: PR touches doc-relevant paths."
+            echo "should_run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Skipping: no doc-relevant paths changed."
+            echo "should_run=false" >> "$GITHUB_OUTPUT"
+          fi
+
+  propose-docs:
+    needs: classify
+    if: needs.classify.outputs.should_run == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      models: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Gather PR context
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_NUMBER: ${{ needs.classify.outputs.pr_number }}
+        run: |
+          gh pr view "$PR_NUMBER" --json number,title,body,url \
+            --jq '"PR #\(.number): \(.title)\n\(.url)\n\n\(.body // "(no description)")"' \
+            > pr-summary.txt
+
+          gh pr view "$PR_NUMBER" --json files --jq '.files[].path' > changed_files.txt
+
+          gh pr diff "$PR_NUMBER" > pr.diff || true
+          # Keep the prompt a reasonable size regardless of PR size.
+          head -c 20000 pr.diff > pr.diff.trunc && mv pr.diff.trunc pr.diff
+
+      - name: Build prompt
+        run: |
+          {
+            echo "## Merged pull request"
+            echo
+            cat pr-summary.txt
+            echo
+            echo "## Changed files"
+            echo '```'
+            cat changed_files.txt
+            echo '```'
+            echo
+            echo "## Diff (may be truncated)"
+            echo '```diff'
+            cat pr.diff
+            echo '```'
+            echo
+            echo "## Current AGENTS.md"
+            echo '```markdown'
+            cat AGENTS.md
+            echo '```'
+          } > docs-agent-prompt.txt
+
+      - name: Run AI inference
+        id: inference
+        uses: actions/ai-inference@v1
+        with:
+          prompt-file: docs-agent-prompt.txt
+          system-prompt-file: .github/docs-agent/system-prompt.md
+          model: openai/gpt-4o-mini
+          max-completion-tokens: 4000
+          temperature: 0.2
+
+      - name: Apply response
+        id: apply
+        run: |
+          RESPONSE_FILE="${{ steps.inference.outputs.response-file }}"
+
+          if [ ! -s "$RESPONSE_FILE" ] || grep -q '^NO_CHANGE_NEEDED$' "$RESPONSE_FILE"; then
+            echo "Agent determined no documentation change is needed."
+            echo "no_change=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          awk '/^===AGENTS\.MD===$/{flag=1; next} /^===RATIONALE===$/{flag=0} flag' "$RESPONSE_FILE" > AGENTS.md.new
+          awk '/^===RATIONALE===$/{flag=1; next} flag' "$RESPONSE_FILE" > rationale.md
+
+          if [ ! -s AGENTS.md.new ] || ! head -1 AGENTS.md.new | grep -q '^# AGENTS.md'; then
+            echo "::warning::Docs agent response did not match the expected format; skipping automated PR. Manual review of documentation is recommended."
+            echo "no_change=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          mv AGENTS.md.new AGENTS.md
+
+          {
+            echo "Automated proposal from the docs agent, triggered by #${{ needs.classify.outputs.pr_number }}."
+            echo
+            echo "**This is AI-generated. Review carefully before merging.**"
+            echo
+            echo "### Rationale"
+            cat rationale.md
+          } > pr-body.md
+
+          echo "no_change=false" >> "$GITHUB_OUTPUT"
+
+      - name: Create documentation pull request
+        if: steps.apply.outputs.no_change != 'true'
+        uses: peter-evans/create-pull-request@v7
+        with:
+          add-paths: AGENTS.md
+          commit-message: "docs: update AGENTS.md after #${{ needs.classify.outputs.pr_number }}"
+          branch: docs-agent/pr-${{ needs.classify.outputs.pr_number }}
+          delete-branch: true
+          title: "docs: update AGENTS.md after #${{ needs.classify.outputs.pr_number }}"
+          labels: |
+            documentation
+            automated
+          body-path: pr-body.md
